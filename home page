@@ -1,0 +1,1259 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Original Gospel Music &amp; Album Licensing | Gospel Worship &amp; Praise</title>
+
+  <meta name="description" content="Explore original gospel worship music from Gospel Worship & Praise. Discover a 10-song collection, review licensing information, and contact us directly about music for ministry, media, film, and creative projects.">
+
+  <meta name="keywords" content="original gospel music, gospel worship songs, gospel music licensing, Christian music, worship music collection, gospel music for films, gospel music for churches, gospel music for podcasts, gospel music for videos, original Christian compositions, gospel album">
+
+  <meta name="author" content="Gospel Worship &amp; Praise">
+  <meta name="robots" content="index, follow">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Original Gospel Music &amp; Album Licensing | Gospel Worship &amp; Praise">
+  <meta property="og:description" content="Explore an original 10-song gospel collection and contact Gospel Worship &amp; Praise directly about licensing for ministry, media, and creative projects.">
+  <meta property="og:site_name" content="Gospel Worship &amp; Praise">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Original Gospel Music | Gospel Worship &amp; Praise">
+  <meta name="twitter:description" content="Discover original gospel music and inquire directly about licensing for your next project.">
+
+  <meta name="theme-color" content="#F7F2E9">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: {
+              50: '#FFFDF9',
+              100: '#F7F2E9',
+              200: '#EDE4D3',
+              300: '#DFD2BC'
+            },
+            forest: {
+              700: '#2D4739',
+              800: '#21362B',
+              900: '#16261E'
+            },
+            earth: {
+              600: '#7A5C3E',
+              700: '#5F462E',
+              800: '#453220'
+            },
+            gold: {
+              400: '#D6AE5C',
+              500: '#C49A45',
+              600: '#A67E2E'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            serif: ['Playfair Display', 'Georgia', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 100px;
+    }
+
+    body {
+      min-width: 320px;
+    }
+
+    a, button {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 3px solid #C49A45;
+      outline-offset: 4px;
+      border-radius: 6px;
+    }
+
+    .faq-panel {
+      display: none;
+    }
+
+    .faq-panel.is-open {
+      display: block;
+    }
+
+    .faq-chevron {
+      transition: transform 0.2s ease;
+    }
+
+    .faq-trigger[aria-expanded="true"] .faq-chevron {
+      transform: rotate(180deg);
+    }
+
+    .skip-link {
+      position: absolute;
+      left: 12px;
+      top: -100px;
+      z-index: 100;
+      padding: 12px 18px;
+      background: #16261E;
+      color: #FFFDF9;
+      border-radius: 8px;
+    }
+
+    .skip-link:focus {
+      top: 12px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body id="top" class="bg-cream-100 text-forest-900 font-sans antialiased">
+
+  <a href="#main-content" class="skip-link">
+    Skip to main content
+  </a>
+
+  <!-- Navigation -->
+  <header class="sticky top-0 z-40 bg-cream-50/95 backdrop-blur-md border-b border-cream-300 shadow-sm">
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="flex items-center justify-between h-16 sm:h-20">
+
+        <a href="index.html" class="flex items-center gap-3 group">
+
+          <span class="w-10 h-10 rounded-xl bg-forest-700 text-gold-400 flex items-center justify-center shadow-sm" aria-hidden="true">
+
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3"/>
+            </svg>
+
+          </span>
+
+          <div>
+            <span class="font-serif text-lg sm:text-xl font-bold text-forest-900 tracking-tight block leading-none">
+              Gospel Worship &amp; Praise
+            </span>
+
+            <span class="text-xs text-earth-600 font-medium tracking-wide hidden sm:block mt-1">
+              Original Gospel Music &amp; Direct Licensing
+            </span>
+          </div>
+
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Main navigation" class="hidden md:flex items-center gap-7 text-sm font-medium text-forest-800">
+
+          <a href="index.html" class="hover:text-earth-600 py-2">
+            Home
+          </a>
+
+          <a href="index.html#playlist" class="hover:text-earth-600 py-2">
+            Playlist
+          </a>
+
+          <a href="index.html#reflection" class="hover:text-earth-600 py-2">
+            Reflections
+          </a>
+
+          <a href="#top" aria-current="page" class="text-earth-700 font-semibold border-b-2 border-gold-500 py-2">
+            Services &amp; Album
+          </a>
+
+          <a href="mailto:admin@leadwithspeaking.com?subject=Gospel%20Music%20Licensing%20Inquiry"
+             class="inline-flex items-center px-4 py-2.5 rounded-xl bg-forest-700 text-cream-50 hover:bg-forest-800 shadow-sm font-semibold">
+
+            Contact About Licensing
+
+          </a>
+
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          class="md:hidden p-3 rounded-xl text-forest-800 hover:bg-cream-200 focus:ring-2 focus:ring-forest-700">
+
+          <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+
+          <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+
+        </button>
+
+      </div>
+
+    </div>
+
+    <!-- Mobile Navigation -->
+    <div id="mobile-menu" class="hidden md:hidden bg-cream-50 border-t border-cream-300 px-4 pt-3 pb-5 space-y-2">
+
+      <a href="index.html" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-forest-800 hover:bg-cream-200">
+        Home
+      </a>
+
+      <a href="index.html#playlist" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-forest-800 hover:bg-cream-200">
+        Playlist
+      </a>
+
+      <a href="index.html#reflection" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-forest-800 hover:bg-cream-200">
+        Reflections
+      </a>
+
+      <a href="#tracklist" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-forest-800 hover:bg-cream-200">
+        Album Tracklist
+      </a>
+
+      <a href="#faq" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-forest-800 hover:bg-cream-200">
+        Questions
+      </a>
+
+      <a href="mailto:admin@leadwithspeaking.com?subject=Gospel%20Music%20Licensing%20Inquiry"
+         class="block px-4 py-3 rounded-xl text-base font-semibold bg-forest-700 text-cream-50 text-center mt-2">
+        Contact About Licensing
+      </a>
+
+    </div>
+
+  </header>
+
+
+  <main id="main-content">
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-gradient-to-b from-cream-50 via-cream-100 to-cream-100 border-b border-cream-300">
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+
+          <!-- Offer Introduction -->
+          <div class="lg:col-span-7 space-y-6">
+
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cream-200 border border-cream-300 text-earth-700 text-xs sm:text-sm font-semibold tracking-wide">
+
+              <span class="w-2 h-2 rounded-full bg-gold-600" aria-hidden="true"></span>
+
+              <span>Original Gospel Music &bull; Direct Creator Contact</span>
+
+            </div>
+
+            <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-forest-900 leading-tight tracking-tight">
+
+              Original Gospel Music for Worship, Media, and Creative Projects
+
+            </h1>
+
+            <p class="text-base sm:text-lg text-forest-800/90 leading-relaxed max-w-2xl">
+
+              Explore an original 10-song gospel collection created for people who want meaningful music for ministry, storytelling, visual media, and other creative work. Contact the creator directly to discuss the collection, licensing, and intended use.
+
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+
+              <div class="bg-cream-50 border border-cream-300 rounded-2xl p-5 shadow-sm space-y-2">
+
+                <div class="flex items-center gap-2.5 text-forest-800 font-bold text-sm">
+
+                  <span class="w-8 h-8 rounded-lg bg-forest-700 text-gold-400 flex items-center justify-center" aria-hidden="true">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+                    </svg>
+                  </span>
+
+                  <span>No Public Audio Previews</span>
+
+                </div>
+
+                <p class="text-sm text-forest-800/85 leading-relaxed">
+
+                  The full audio files are not publicly displayed on this page. Contact the creator to discuss the music and available information about the collection.
+
+                </p>
+
+              </div>
+
+              <div class="bg-cream-50 border border-cream-300 rounded-2xl p-5 shadow-sm space-y-2">
+
+                <div class="flex items-center gap-2.5 text-forest-800 font-bold text-sm">
+
+                  <span class="w-8 h-8 rounded-lg bg-earth-700 text-gold-400 flex items-center justify-center" aria-hidden="true">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                    </svg>
+                  </span>
+
+                  <span>Discuss Your Intended Use</span>
+
+                </div>
+
+                <p class="text-sm text-forest-800/85 leading-relaxed">
+
+                  Ask about licensing for your particular project. Usage permissions and any applicable restrictions can be discussed and confirmed directly.
+
+                </p>
+
+              </div>
+
+            </div>
+
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+
+              <a href="mailto:admin@leadwithspeaking.com?subject=Inquiry%20About%20the%2010-Song%20Gospel%20Collection"
+                 class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-forest-700 text-cream-50 font-semibold text-base hover:bg-forest-800 shadow-md">
+
+                Contact About the 10-Song Collection
+
+                <span aria-hidden="true">&rarr;</span>
+
+              </a>
+
+              <a href="#tracklist"
+                 class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-cream-50 text-forest-800 font-semibold text-base border border-cream-300 hover:bg-cream-200">
+
+                Explore the Tracklist
+
+              </a>
+
+            </div>
+
+          </div>
+
+
+          <!-- Album Price Card -->
+          <div class="lg:col-span-5">
+
+            <div class="bg-cream-50 rounded-2xl border-2 border-forest-700 shadow-xl overflow-hidden">
+
+              <div class="bg-forest-800 text-cream-50 px-6 py-4 flex items-center justify-between">
+
+                <span class="px-2.5 py-1 rounded-md bg-gold-500 text-forest-900 text-xs font-bold uppercase tracking-wider">
+                  Original Music Collection
+                </span>
+
+                <span class="text-xs text-cream-200 font-medium">
+                  10 Original Tracks
+                </span>
+
+              </div>
+
+              <div class="p-6 sm:p-8 space-y-6">
+
+                <div>
+
+                  <p class="text-xs font-bold uppercase tracking-widest text-earth-600">
+                    Listed Collection Price
+                  </p>
+
+                  <div class="flex items-baseline gap-2 mt-1">
+
+                    <span class="font-serif text-4xl sm:text-5xl font-bold text-forest-900">
+                      $49
+                    </span>
+
+                    <span class="text-sm font-semibold text-earth-700">
+                      USD
+                    </span>
+
+                  </div>
+
+                  <p class="text-xs text-forest-800/75 mt-2">
+                    Listed price for the 10-song collection. Contact the creator directly for details about availability, licensing terms, and next steps.
+                  </p>
+
+                </div>
+
+                <ul class="space-y-3 text-sm text-forest-900 border-t border-b border-cream-200 py-5">
+
+                  <li class="flex items-start gap-2.5">
+                    <span class="text-forest-700 font-bold" aria-hidden="true">✓</span>
+                    <span>10 original gospel music tracks.</span>
+                  </li>
+
+                  <li class="flex items-start gap-2.5">
+                    <span class="text-forest-700 font-bold" aria-hidden="true">✓</span>
+                    <span>Track descriptions, moods, and instrumentation information.</span>
+                  </li>
+
+                  <li class="flex items-start gap-2.5">
+                    <span class="text-forest-700 font-bold" aria-hidden="true">✓</span>
+                    <span>Direct communication with the creator about your project.</span>
+                  </li>
+
+                  <li class="flex items-start gap-2.5">
+                    <span class="text-forest-700 font-bold" aria-hidden="true">✓</span>
+                    <span>Licensing details discussed and confirmed before any agreement.</span>
+                  </li>
+
+                </ul>
+
+                <a href="mailto:admin@leadwithspeaking.com?subject=10-Song%20Gospel%20Collection%20Inquiry"
+                   class="block w-full py-4 px-6 rounded-xl bg-forest-700 text-cream-50 font-semibold text-base hover:bg-forest-800 shadow-md text-center">
+
+                  Email About This Collection
+
+                  <span aria-hidden="true">&rarr;</span>
+
+                </a>
+
+                <p class="text-xs text-center text-earth-700 leading-relaxed">
+                  This page does not process payments or automatically deliver music. Contact the creator directly for arrangements.
+                </p>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- Licensing Information -->
+    <section id="licensing-terms" class="py-14 sm:py-20 border-b border-cream-300">
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="max-w-3xl mb-10 sm:mb-12">
+
+          <span class="text-xs font-bold uppercase tracking-widest text-earth-600 block mb-2">
+            Music Licensing &amp; Project Inquiries
+          </span>
+
+          <h2 class="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-forest-900">
+            Music for More Than One Kind of Project
+          </h2>
+
+          <p class="text-forest-800/85 mt-3 text-base leading-relaxed">
+
+            Original gospel music can become part of a larger creative vision. Whether you are producing a video, planning a worship experience, creating a film, or developing a media project, contact the creator to discuss how the music may fit your needs.
+
+          </p>
+
+        </div>
+
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+          <div class="bg-cream-50 border border-cream-300 rounded-2xl p-6 shadow-sm space-y-3">
+
+            <span class="inline-flex items-center px-2.5 py-1 rounded-lg bg-cream-200 text-forest-800 text-xs font-bold">
+              01 &bull; Digital Media
+            </span>
+
+            <h3 class="font-serif text-xl font-bold text-forest-900">
+              YouTube &amp; Social Media
+            </h3>
+
+            <p class="text-sm text-forest-800/85 leading-relaxed">
+              Explore music for videos, channel content, social media projects, reels, and other digital productions.
+            </p>
+
+          </div>
+
+
+          <div class="bg-cream-50 border border-cream-300 rounded-2xl p-6 shadow-sm space-y-3">
+
+            <span class="inline-flex items-center px-2.5 py-1 rounded-lg bg-cream-200 text-forest-800 text-xs font-bold">
+              02 &bull; Spoken Content
+            </span>
+
+            <h3 class="font-serif text-xl font-bold text-forest-900">
+              Podcasts &amp; Broadcasts
+            </h3>
+
+            <p class="text-sm text-forest-800/85 leading-relaxed">
+              Discuss music for podcast introductions, devotional content, radio programming, and other spoken-word productions.
+            </p>
+
+          </div>
+
+
+          <div class="bg-cream-50 border border-cream-300 rounded-2xl p-6 shadow-sm space-y-3">
+
+            <span class="inline-flex items-center px-2.5 py-1 rounded-lg bg-cream-200 text-forest-800 text-xs font-bold">
+              03 &bull; Visual Storytelling
+            </span>
+
+            <h3 class="font-serif text-xl font-bold text-forest-900">
+              Films &amp; Documentaries
+            </h3>
+
+            <p class="text-sm text-forest-800/85 leading-relaxed">
+              Explore potential music use in independent films, documentaries, visual storytelling, and commercial productions.
+            </p>
+
+          </div>
+
+
+          <div class="bg-cream-50 border border-cream-300 rounded-2xl p-6 shadow-sm space-y-3">
+
+            <span class="inline-flex items-center px-2.5 py-1 rounded-lg bg-cream-200 text-forest-800 text-xs font-bold">
+              04 &bull; Ministry
+            </span>
+
+            <h3 class="font-serif text-xl font-bold text-forest-900">
+              Churches &amp; Worship Services
+            </h3>
+
+            <p class="text-sm text-forest-800/85 leading-relaxed">
+              Consider music for church media, worship presentations, ministry projects, conferences, and community gatherings.
+            </p>
+
+          </div>
+
+
+          <div class="bg-cream-50 border border-cream-300 rounded-2xl p-6 shadow-sm space-y-3">
+
+            <span class="inline-flex items-center px-2.5 py-1 rounded-lg bg-cream-200 text-forest-800 text-xs font-bold">
+              05 &bull; Creative Work
+            </span>
+
+            <h3 class="font-serif text-xl font-bold text-forest-900">
+              Personal &amp; Client Projects
+            </h3>
+
+            <p class="text-sm text-forest-800/85 leading-relaxed">
+              Ask about music for personal projects, client productions, creative presentations, and other original work.
+            </p>
+
+          </div>
+
+
+          <div class="bg-forest-800 text-cream-50 border border-forest-900 rounded-2xl p-6 shadow-md space-y-3">
+
+            <span class="text-gold-400 text-xs font-bold uppercase tracking-wider">
+              Licensing Matters
+            </span>
+
+            <h3 class="font-serif text-xl font-bold text-cream-50">
+              Confirm Your Usage Rights
+            </h3>
+
+            <p class="text-sm text-cream-200 leading-relaxed">
+              Different projects may require different permissions. Contact the creator to discuss your intended use and receive the applicable terms in writing.
+            </p>
+
+            <a href="mailto:admin@leadwithspeaking.com?subject=Question%20About%20Gospel%20Music%20Licensing"
+               class="inline-flex items-center gap-2 text-gold-400 font-semibold text-sm hover:text-cream-50">
+
+              Ask About Licensing
+
+              <span aria-hidden="true">&rarr;</span>
+
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- Tracklist -->
+    <section id="tracklist" class="py-14 sm:py-20 bg-cream-50 border-b border-cream-300">
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+
+          <div class="max-w-2xl">
+
+            <span class="text-xs font-bold uppercase tracking-widest text-earth-600 block mb-2">
+              Original Music Collection &bull; 10 Tracks
+            </span>
+
+            <h2 class="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-forest-900">
+              Explore the 10-Song Collection
+            </h2>
+
+            <p class="text-forest-800/85 mt-3 text-base leading-relaxed">
+              Review the song titles, musical direction, instrumentation, and approximate track lengths. Audio previews are not displayed on this page. Contact the creator if you have questions about the collection.
+            </p>
+
+          </div>
+
+          <div class="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-cream-100 border border-cream-300 text-xs sm:text-sm font-semibold text-forest-800 shrink-0">
+
+            <span aria-hidden="true">♪</span>
+
+            <span>Track Information &bull; No Public Audio Samples</span>
+
+          </div>
+
+        </div>
+
+
+        <div class="bg-cream-100 border border-cream-300 rounded-2xl overflow-hidden shadow-sm">
+
+          <div class="hidden md:grid md:grid-cols-12 gap-4 px-6 py-3.5 bg-forest-800 text-cream-50 text-xs font-bold uppercase tracking-wider">
+
+            <div class="col-span-1">#</div>
+            <div class="col-span-4">Original Song Title</div>
+            <div class="col-span-3">Mood &amp; Instrumentation</div>
+            <div class="col-span-1">Length</div>
+            <div class="col-span-3 text-right">Availability</div>
+
+          </div>
+
+
+          <div class="divide-y divide-cream-300">
+
+            <!-- Track 1 -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-4 px-5 sm:px-6 py-4 items-center hover:bg-cream-50">
+
+              <div class="md:col-span-1 text-xs font-bold text-earth-700">01</div>
+
+              <div class="md:col-span-4 font-serif text-base sm:text-lg font-bold text-forest-900">
+                Better Than Yesterday
+              </div>
+
+              <div class="md:col-span-3 text-xs sm:text-sm text-forest-800/85">
+                Uplifting Anthem &bull; 96 BPM &bull; Warm Piano &amp; Choir
+              </div>
+
+              <div class="md:col-span-1 text-xs font-semibold text-earth-700">
+                03:48
+              </div>
+
+              <div class="md:col-span-3 md:text-right">
+                <span class="inline-flex items-center px-3 py-1 rounded-lg bg-cream-200 border border-cream-300 text-forest-900 text-xs font-semibold">
+                  Collection Track
+                </span>
+              </div>
+
+            </div>
+
+
+            <!-- Track 2 -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-4 px-5 sm:px-6 py-4 items-center hover:bg-cream-50">
+
+              <div class="md:col-span-1 text-xs font-bold text-earth-700">02</div>
+
+              <div class="md:col-span-4 font-serif text-base sm:text-lg font-bold text-forest-900">
+                Hold Me Higher
+              </div>
+
+              <div class="md:col-span-3 text-xs sm:text-sm text-forest-800/85">
+                Praise &amp; Worship &bull; 78 BPM &bull; Soulful Organ &amp; Strings
+              </div>
+
+              <div class="md:col-span-1 text-xs font-semibold text-earth-700">
+                04:15
+              </div>
+
+              <div class="md:col-span-3 md:text-right">
+                <span class="inline-flex items-center px-3 py-1 rounded-lg bg-cream-200 border border-cream-300 text-forest-900 text-xs font-semibold">
+                  Collection Track
+                </span>
+              </div>
+
+            </div>
+
+
+            <!-- Track 3 -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-4 px-5 sm:px-6 py-4 items-center hover:bg-cream-50">
+
+              <div class="md:col-span-1 text-xs font-bold text-earth-700">03</div>
+
+              <div class="md:col-span-4 font-serif text-base sm:text-lg font-bold text-forest-900">
+                Raise My Hands
+              </div>
+
+              <div class="md:col-span-3 text-xs sm:text-sm text-forest-800/85">
+                Worship &amp; Healing &bull; 72 BPM &bull; Acoustic &amp; Ambient Pads
+              </div>
+
+              <div class="md:col-span-1 text-xs font-semibold text-earth-700">
+                04:32
+              </div>
+
+              <div class="md:col-span-3 md:text-right">
+                <span class="inline-flex items-center px-3 py-1 rounded-lg bg-cream-200 border border-cream-300 text-forest-900 text-xs font-semibold">
+                  Collection Track
+                </span>
+              </div>
+
+            </div>
+
+
+            <!-- Track 4 -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-4 px-5 sm:px-6 py-4 items-center hover:bg-cream-50">
+
+              <div class="md:col-span-1 text-xs font-bold text-earth-700">04</div>
+
+              <div class="md:col-span-4 font-serif text-base sm:text-lg font-bold text-forest-900">
+                Mercy on Me
+              </div>
+
+              <div class="md:col-span-3 text-xs sm:text-sm text-forest-800/85">
+                Reflective Prayer &bull; 68 BPM &bull; Grand Piano &amp; Cello
+              </div>
+
+              <div class="md:col-span-1 text-xs font-semibold text-earth-700">
+                03:54
+              </div>
+
+              <div class="md:col-span-3 md:text-right">
+                <span class="inline-flex items-center px-3 py-1 rounded-lg bg-cream-200 border border-cream-300 text-forest-900 text-xs font-semibold">
+                  Collection Track
+                </span>
+              </div>
+
+            </div>
+
+
+            <!-- Track 5 -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-4 px-5 sm:px-6 py-4 items-center hover:bg-cream-50">
+
+              <div class="md:col-span-1 text-xs font-bold text-earth-700">05</div>
+
+              <div class="md:col-span-4 font-serif text-base sm:text-lg font-bold text-forest-900">
+                Still Held
+              </div>
+
+              <div class="md:col-span-3 text-xs sm:text-sm text-forest-800/85">
+                Comfort &amp; Peace &bull; 74 BPM &bull; Soft Keys &amp; Harmonies
+              </div>
+
+              <div class="md:col-span-1 text-xs font-semibold text-earth-700">
+                04:08
+              </div>
+
+              <div class="md:col-span-3 md:text-right">
+                <span class="inline-flex items-center px-3 py-1 rounded-lg bg-cream-200 border border-cream-300 text-forest-900 text-xs font-semibold">
+                  Collection Track
+                </span>
+              </div>
+
+            </div>
+
+
+            <!-- Track 6 -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-4 px-5 sm:px-6 py-4 items-center hover:bg-cream-50">
+
+              <div class="md:col-span-1 text-xs font-bold text-earth-700">06</div>
+
+              <div class="md:col-span-4 font-serif text-base sm:text-lg font-bold text-forest-900">
+                Holy in the Halls
+              </div>
+
+              <div class="md:col-span-3 text-xs sm:text-sm text-forest-800/85">
+                Urban Gospel &bull; 92 BPM &bull; Crisp Percussion &amp; Rhodes
+              </div>
+
+              <div class="md:col-span-1 text-xs font-semibold text-earth-700">
+                03:36
+              </div>
+
+              <div class="md:col-span-3 md:text-right">
+                <span class="inline-flex items-center px-3 py-1 rounded-lg bg-cream-200 border border-cream-300 text-forest-900 text-xs font-semibold">
+                  Collection Track
+                </span>
+              </div>
+
+            </div>
+
+
+            <!-- Track 7 -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-4 px-5 sm:px-6 py-4 items-center hover:bg-cream-50">
+
+              <div class="md:col-span-1 text-xs font-bold text-earth-700">07</div>
+
+              <div class="md:col-span-4 font-serif text-base sm:text-lg font-bold text-forest-900">
+                Morning Mercy
+              </div>
+
+              <div class="md:col-span-3 text-xs sm:text-sm text-forest-800/85">
+                Devotional Dawn &bull; 82 BPM &bull; Acoustic Guitar &amp; Choir
+              </div>
+
+              <div class="md:col-span-1 text-xs font-semibold text-earth-700">
+                03:59
+              </div>
+
+              <div class="md:col-span-3 md:text-right">
+                <span class="inline-flex items-center px-3 py-1 rounded-lg bg-cream-200 border border-cream-300 text-forest-900 text-xs font-semibold">
+                  Collection Track
+                </span>
+              </div>
+
+            </div>
+
+
+            <!-- Track 8 -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-4 px-5 sm:px-6 py-4 items-center hover:bg-cream-50">
+
+              <div class="md:col-span-1 text-xs font-bold text-earth-700">08</div>
+
+              <div class="md:col-span-4 font-serif text-base sm:text-lg font-bold text-forest-900">
+                Restoring Waters
+              </div>
+
+              <div class="md:col-span-3 text-xs sm:text-sm text-forest-800/85">
+                Soaking &amp; Renewal &bull; 66 BPM &bull; Orchestral Swells &amp; Piano
+              </div>
+
+              <div class="md:col-span-1 text-xs font-semibold text-earth-700">
+                04:44
+              </div>
+
+              <div class="md:col-span-3 md:text-right">
+                <span class="inline-flex items-center px-3 py-1 rounded-lg bg-cream-200 border border-cream-300 text-forest-900 text-xs font-semibold">
+                  Collection Track
+                </span>
+              </div>
+
+            </div>
+
+
+            <!-- Track 9 -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-4 px-5 sm:px-6 py-4 items-center hover:bg-cream-50">
+
+              <div class="md:col-span-1 text-xs font-bold text-earth-700">09</div>
+
+              <div class="md:col-span-4 font-serif text-base sm:text-lg font-bold text-forest-900">
+                Steady in the Fire
+              </div>
+
+              <div class="md:col-span-3 text-xs sm:text-sm text-forest-800/85">
+                Bold Faith &bull; 88 BPM &bull; Gospel Drums, Bass &amp; Brass
+              </div>
+
+              <div class="md:col-span-1 text-xs font-semibold text-earth-700">
+                03:51
+              </div>
+
+              <div class="md:col-span-3 md:text-right">
+                <span class="inline-flex items-center px-3 py-1 rounded-lg bg-cream-200 border border-cream-300 text-forest-900 text-xs font-semibold">
+                  Collection Track
+                </span>
+              </div>
+
+            </div>
+
+
+            <!-- Track 10 -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-4 px-5 sm:px-6 py-4 items-center hover:bg-cream-50">
+
+              <div class="md:col-span-1 text-xs font-bold text-earth-700">10</div>
+
+              <div class="md:col-span-4 font-serif text-base sm:text-lg font-bold text-forest-900">
+                Steps in Gold
+              </div>
+
+              <div class="md:col-span-3 text-xs sm:text-sm text-forest-800/85">
+                Joyful Benediction &bull; 102 BPM &bull; Uplifting Gospel Groove
+              </div>
+
+              <div class="md:col-span-1 text-xs font-semibold text-earth-700">
+                04:02
+              </div>
+
+              <div class="md:col-span-3 md:text-right">
+                <span class="inline-flex items-center px-3 py-1 rounded-lg bg-cream-200 border border-cream-300 text-forest-900 text-xs font-semibold">
+                  Collection Track
+                </span>
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <!-- Tracklist Summary -->
+          <div class="bg-cream-200/70 px-5 sm:px-6 py-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-t border-cream-300">
+
+            <p class="text-xs sm:text-sm text-forest-900 font-medium">
+              <strong>Total Album Runtime:</strong> 40 minutes, 05 seconds
+              &bull;
+              <strong>Formats listed:</strong> 24-Bit WAV + 320kbps MP3
+            </p>
+
+            <a href="mailto:admin@leadwithspeaking.com?subject=Question%20About%20the%2010-Song%20Collection"
+               class="px-5 py-2.5 rounded-xl bg-forest-700 text-cream-50 text-sm font-semibold hover:bg-forest-800 text-center">
+
+              Ask About the Collection
+
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- FAQ -->
+    <section id="faq" class="py-14 sm:py-20 bg-cream-100">
+
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
+
+          <span class="text-xs font-bold uppercase tracking-widest text-earth-600 block mb-2">
+            Collection &amp; Licensing Questions
+          </span>
+
+          <h2 class="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-forest-900">
+            Frequently Asked Questions
+          </h2>
+
+          <p class="text-forest-800/85 mt-3 text-base">
+            Find answers about the music collection, audio previews, intended uses, and how to contact the creator.
+          </p>
+
+        </div>
+
+
+        <div class="space-y-4" id="faq-accordion">
+
+          <!-- FAQ 1 -->
+          <div class="faq-item bg-cream-50 border border-cream-300 rounded-2xl overflow-hidden shadow-sm">
+
+            <button
+              type="button"
+              class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-serif text-lg font-bold text-forest-900 hover:bg-cream-200/40"
+              aria-expanded="true"
+              aria-controls="faq-panel-1"
+              id="faq-button-1">
+
+              <span>Why are audio samples or previews not displayed?</span>
+
+              <svg class="faq-chevron w-5 h-5 text-earth-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+
+            </button>
+
+            <div id="faq-panel-1" class="faq-panel is-open px-6 pb-5 text-sm sm:text-base text-forest-800/90 leading-relaxed border-t border-cream-200 pt-4" role="region" aria-labelledby="faq-button-1">
+
+              Public audio previews can be copied or captured. This page therefore displays track information rather than playable audio. Contact the creator if you need more information before discussing a licensing arrangement.
+
+            </div>
+
+          </div>
+
+
+          <!-- FAQ 2 -->
+          <div class="faq-item bg-cream-50 border border-cream-300 rounded-2xl overflow-hidden shadow-sm">
+
+            <button
+              type="button"
+              class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-serif text-lg font-bold text-forest-900 hover:bg-cream-200/40"
+              aria-expanded="false"
+              aria-controls="faq-panel-2"
+              id="faq-button-2">
+
+              <span>Can I use the music in my own projects?</span>
+
+              <svg class="faq-chevron w-5 h-5 text-earth-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+
+            </button>
+
+            <div id="faq-panel-2" class="faq-panel px-6 pb-5 text-sm sm:text-base text-forest-800/90 leading-relaxed border-t border-cream-200 pt-4" role="region" aria-labelledby="faq-button-2">
+
+              The collection is presented for people interested in music for ministry, digital media, films, podcasts, and other creative projects. Contact the creator with details about your intended use so the applicable licensing permissions can be discussed and confirmed.
+
+            </div>
+
+          </div>
+
+
+          <!-- FAQ 3 -->
+          <div class="faq-item bg-cream-50 border border-cream-300 rounded-2xl overflow-hidden shadow-sm">
+
+            <button
+              type="button"
+              class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-serif text-lg font-bold text-forest-900 hover:bg-cream-200/40"
+              aria-expanded="false"
+              aria-controls="faq-panel-3"
+              id="faq-button-3">
+
+              <span>Can I resell or redistribute the original music files?</span>
+
+              <svg class="faq-chevron w-5 h-5 text-earth-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+
+            </button>
+
+            <div id="faq-panel-3" class="faq-panel px-6 pb-5 text-sm sm:text-base text-forest-800/90 leading-relaxed border-t border-cream-200 pt-4" role="region" aria-labelledby="faq-button-3">
+
+              The original music files are not offered for unrestricted resale or redistribution as standalone audio. If your project involves adapting, distributing, or incorporating the music into another product, contact the creator to discuss the permissions required.
+
+            </div>
+
+          </div>
+
+
+          <!-- FAQ 4 -->
+          <div class="faq-item bg-cream-50 border border-cream-300 rounded-2xl overflow-hidden shadow-sm">
+
+            <button
+              type="button"
+              class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-serif text-lg font-bold text-forest-900 hover:bg-cream-200/40"
+              aria-expanded="false"
+              aria-controls="faq-panel-4"
+              id="faq-button-4">
+
+              <span>How do I ask about purchasing or licensing the collection?</span>
+
+              <svg class="faq-chevron w-5 h-5 text-earth-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+
+            </button>
+
+            <div id="faq-panel-4" class="faq-panel px-6 pb-5 text-sm sm:text-base text-forest-800/90 leading-relaxed border-t border-cream-200 pt-4" role="region" aria-labelledby="faq-button-4">
+
+              Send an email to admin@leadwithspeaking.com. Include your name, the project you have in mind, and how you would like to use the music. The creator can respond with information about availability, pricing, licensing terms, and next steps. This website does not process payments or automatically deliver music.
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-14 sm:py-20 bg-cream-50 border-t border-cream-300">
+
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="bg-forest-800 text-cream-50 rounded-3xl p-8 sm:p-12 text-center shadow-xl">
+
+          <span class="text-gold-400 text-xs font-bold uppercase tracking-widest">
+            Direct Creator Contact
+          </span>
+
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-3">
+            Have a Project in Mind?
+          </h2>
+
+          <p class="text-cream-200 mt-4 max-w-2xl mx-auto leading-relaxed">
+
+            Tell us what you are creating and how you envision using original gospel music. Reach out directly to discuss the collection and licensing possibilities.
+
+          </p>
+
+          <a href="mailto:admin@leadwithspeaking.com?subject=Gospel%20Music%20Inquiry"
+             class="inline-flex items-center justify-center gap-2 mt-8 px-7 py-4 rounded-xl bg-gold-500 text-forest-900 font-bold hover:bg-gold-400 shadow-md">
+
+            Email admin@leadwithspeaking.com
+
+            <span aria-hidden="true">&rarr;</span>
+
+          </a>
+
+          <p class="text-xs text-cream-200/80 mt-5">
+            Direct inquiries only. No checkout or payment form on this page.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- Footer -->
+  <footer class="bg-forest-900 text-cream-200 border-t border-forest-800">
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12">
+
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-forest-800">
+
+        <div>
+
+          <span class="font-serif text-xl font-bold text-cream-50 block">
+            Gospel Worship &amp; Praise
+          </span>
+
+          <p class="text-sm text-cream-300/80 mt-2">
+            Original Gospel Music &amp; Direct Licensing Inquiries.
+          </p>
+
+        </div>
+
+
+        <nav aria-label="Footer navigation" class="flex flex-wrap items-center gap-6 text-sm font-medium">
+
+          <a href="index.html" class="hover:text-gold-400">
+            Home
+          </a>
+
+          <a href="index.html#playlist" class="hover:text-gold-400">
+            Playlist
+          </a>
+
+          <a href="index.html#reflection" class="hover:text-gold-400">
+            Reflections
+          </a>
+
+          <a href="#tracklist" class="hover:text-gold-400">
+            Tracklist
+          </a>
+
+          <a href="#faq" class="hover:text-gold-400">
+            FAQ
+          </a>
+
+          <a href="#top" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-forest-800 text-gold-400 hover:bg-forest-700">
+            Back to Top
+            <span aria-hidden="true">&uarr;</span>
+          </a>
+
+        </nav>
+
+      </div>
+
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-cream-300/75">
+
+        <p>
+          &copy; 2026 Gospel Worship &amp; Praise. All rights reserved.
+        </p>
+
+        <a href="mailto:admin@leadwithspeaking.com"
+           class="hover:text-gold-400">
+          admin@leadwithspeaking.com
+        </a>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+
+  <!-- Navigation and FAQ Functionality -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+
+      // Mobile navigation
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const menuIconOpen = document.getElementById('menu-icon-open');
+      const menuIconClose = document.getElementById('menu-icon-close');
+      const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+      function closeMobileMenu() {
+        mobileMenu.classList.add('hidden');
+        menuIconOpen.classList.remove('hidden');
+        menuIconClose.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        mobileMenuBtn.setAttribute('aria-label', 'Open navigation menu');
+      }
+
+      function toggleMobileMenu() {
+        const isOpen = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+
+        if (isOpen) {
+          closeMobileMenu();
+        } else {
+          mobileMenu.classList.remove('hidden');
+          menuIconOpen.classList.add('hidden');
+          menuIconClose.classList.remove('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'true');
+          mobileMenuBtn.setAttribute('aria-label', 'Close navigation menu');
+        }
+      }
+
+      mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+
+      mobileNavLinks.forEach((link) => {
+        link.addEventListener('click', closeMobileMenu);
+      });
+
+
+      // FAQ accordion
+      const faqTriggers = document.querySelectorAll('.faq-trigger');
+
+      faqTriggers.forEach((trigger) => {
+
+        trigger.addEventListener('click', () => {
+
+          const isExpanded = trigger.getAttribute('aria-expanded') === 'true';
+          const panelId = trigger.getAttribute('aria-controls');
+          const panel = document.getElementById(panelId);
+
+          trigger.setAttribute('aria-expanded', String(!isExpanded));
+
+          if (panel) {
+            panel.classList.toggle('is-open', !isExpanded);
+          }
+
+        });
+
+      });
+
+
+      // Close mobile navigation with Escape
+      document.addEventListener('keydown', (event) => {
+
+        if (
+          event.key === 'Escape' &&
+          mobileMenuBtn.getAttribute('aria-expanded') === 'true'
+        ) {
+          closeMobileMenu();
+          mobileMenuBtn.focus();
+        }
+
+      });
+
+    });
+  </script>
+
+</body>
+</html>
