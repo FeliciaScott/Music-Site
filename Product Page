@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Original Gospel Music Collections | Gospel Song Licensing</title>
+
+<meta name="description" content="Discover original gospel music collections for artists, churches, filmmakers, producers and content creators. Purchase 5 to 50 songs with creative and commercial usage rights.">
+<meta name="keywords" content="original gospel songs, gospel music licensing, gospel music for filmmakers, Christian music for projects, gospel songs for sale, commercial gospel music, gospel music for churches, inspirational music, gospel music catalog">
+<meta name="author" content="Original Gospel Music Creator">
+
+<style>
+#gm-store {
+  --cream: #F7F2E8;
+  --brown: #49352A;
+  --brown2: #674C3B;
+  --blue: #294F6D;
+  --blue2: #3D6F91;
+  --lightblue: #DCEAF1;
+  --text: #302820;
+  --muted: #71685F;
+  --white: #FFFFFF;
+  --border: #D9CDBD;
+
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--cream);
+  color: var(--text);
+  line-height: 1.7;
+  width: 100%;
+  overflow: hidden;
+}
+
+#gm-store * {
+  box-sizing: border-box;
+}
+
+#gm-store a {
+  color: var(--blue);
+}
+
+#gm-store button {
+  font: inherit;
+}
+
+#gm-store button:focus-visible,
+#gm-store a:focus-visible {
+  outline: 3px solid #3D6F91;
+  outline-offset: 4px;
+}
+
+#gm-store .container {
+  max-width: 1120px;
+  margin: auto;
+  padding: 0 24px;
+}
+
+#gm-store .hero {
+  background: linear-gradient(140deg, var(--brown), #2D4355);
+  color: var(--white);
+  padding: 85px 20px;
+  text-align: center;
+}
+
+#gm-store .eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 13px;
+  font-weight: bold;
+  color: #DCEAF1;
+}
+
+#gm-store h1 {
+  font-size: clamp(32px, 6vw, 58px);
+  line-height: 1.15;
+  margin: 20px auto;
+  max-width: 850px;
+}
+
+#gm-store .hero p {
+  font-size: 19px;
+  max-width: 760px;
+  margin: 20px auto 32px;
+  color: #F3EDE4;
+}
+
+#gm-store .btn {
+  display: inline-block;
+  padding: 14px 26px;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+  border: 2px solid var(--blue);
+  background: var(--blue);
+  color: white;
+  cursor: pointer;
+  transition: .2s;
+}
+
+#gm-store .btn:hover {
+  background: var(--blue2);
+  border-color: var(--blue2);
+}
+
+#gm-store .btn-light {
+  background: var(--cream);
+  color: var(--brown);
+  border-color: var(--cream);
+}
+
+#gm-store .section {
+  padding: 70px 0;
+}
+
+#gm-store .section-heading {
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto 45px;
+}
+
+#gm-store h2 {
+  font-size: clamp(27px, 4vw, 40px);
+  line-height: 1.25;
+  color: var(--brown);
+  margin-bottom: 18px;
+}
+
+#gm-store h3 {
+  color: var(--brown);
+  line-height: 1.3;
+}
+
+#gm-store .section-heading p {
+  color: var(--muted);
+  font-size: 17px;
+}
+
+#gm-store .notice {
+  background: var(--lightblue);
+  border-left: 5px solid var(--blue);
+  padding: 24px;
+  border-radius: 5px;
+  margin-bottom: 40px;
+}
+
+#gm-store .sample-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+#gm-store .sample-card {
+  background: white;
+  padding: 26px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+#gm-store .sample-number {
+  color: var(--blue);
+  font-weight: bold;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+#gm-store .sample-card p {
+  color: var(--muted);
+}
+
+#gm-store .sample-tag {
+  display: inline-block;
+  background: var(--lightblue);
+  color: var(--blue);
+  padding: 5px 10px;
+  font-size: 12px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+#gm-store .pricing {
+  background: #EFE7DA;
+}
+
+#gm-store .price-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+#gm-store .price-card {
+  background: white;
+  border: 1px solid var(--border);
+  padding: 30px 25px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+#gm-store .price-card.featured {
+  border: 3px solid var(--blue);
+  box-shadow: 0 8px 25px rgba(41,79,109,.12);
+  position: relative;
+}
+
+#gm-store .featured-label {
+  background: var(--blue);
+  color: white;
+  padding: 7px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+#gm-store .song-count {
+  font-size: 24px;
+  color: var(--brown);
+  font-weight: bold;
+}
+
+#gm-store .price {
+  font-size: 40px;
+  color: var(--blue);
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+#gm-store .per-song {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+#gm-store .price-card ul {
+  padding-left: 20px;
+  margin-bottom: 25px;
+}
+
+#gm-store .price-card li {
+  margin-bottom: 10px;
+}
+
+#gm-store .price-card .btn {
+  width: 100%;
+  text-align: center;
+  margin-top: auto;
+}
+
+#gm-store .benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+#gm-store .benefit {
+  border-top: 3px solid var(--blue);
+  padding: 20px 5px;
+}
+
+#gm-store .benefit h3 {
+  font-size: 20px;
+}
+
+#gm-store .benefit p {
+  color: var(--muted);
+}
+
+#gm-store .dark-section {
+  background: var(--brown);
+  color: white;
+  padding: 70px 0;
+}
+
+#gm-store .dark-section h2 {
+  color: white;
+}
+
+#gm-store .dark-section p {
+  color: #E8DED2;
+}
+
+#gm-store .ideas-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+#gm-store .idea {
+  background: rgba(255,255,255,.08);
+  padding: 20px;
+  border-radius: 6px;
+  border: 1px solid rgba(255,255,255,.15);
+}
+
+#gm-store .contact-box {
+  background: white;
+  padding: 40px;
+  max-width: 750px;
+  margin: auto;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  text-align: center;
+}
+
+#gm-store .contact-box p {
+  color: var(--muted);
+  font-size: 17px;
+}
+
+#gm-store .contact-email {
+  display: inline-block;
+  font-size: clamp(18px, 4vw, 25px);
+  font-weight: bold;
+  color: var(--blue);
+  margin: 20px 0;
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+}
+
+#gm-store .contact-email:hover {
+  color: var(--blue2);
+}
+
+#gm-store .footer {
+  background: #302820;
+  color: #E8DED2;
+  text-align: center;
+  padding: 35px 20px;
+}
+
+#gm-store .footer p {
+  margin: 5px 0;
+}
+
+#gm-store .small {
+  font-size: 13px;
+}
+
+@media(max-width: 800px) {
+  #gm-store .sample-grid,
+  #gm-store .price-grid,
+  #gm-store .benefit-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media(max-width: 560px) {
+  #gm-store .sample-grid,
+  #gm-store .price-grid,
+  #gm-store .benefit-grid,
+  #gm-store .ideas-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #gm-store .hero {
+    padding: 60px 18px;
+  }
+
+  #gm-store .section {
+    padding: 50px 0;
+  }
+
+  #gm-store .contact-box {
+    padding: 23px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div id="gm-store">
+
+<header class="hero">
+  <div class="container">
+
+    <div class="eyebrow">Original Gospel Music Collections</div>
+
+    <h1>Bring Your Vision to Life With Gospel Music</h1>
+
+    <p>
+      Music for the message you want to share, the project you want
+      to create, and the business you want to build.
+      Discover original gospel music created for a wide range
+      of artistic, spiritual, and commercial possibilities.
+    </p>
+
+    <a class="btn btn-light" href="#music-packages">
+      Explore Music Packages
+    </a>
+
+  </div>
+</header>
+
+<main>
+
+<section class="section" id="samples">
+<div class="container">
+
+  <div class="section-heading">
+
+    <h2>Discover the Creative Possibilities</h2>
+
+    <p>
+      The music displayed on this website represents examples
+      of the creative style, quality, and musical direction
+      available through gospel music creation.
+    </p>
+
+  </div>
+
+  <div class="notice">
+
+    <strong>Sample Music & Creative Protection</strong>
+
+    <p>
+      The music presented here serves as a portfolio of creative
+      work. Full recordings and downloadable music are not made
+      available for advance listening or copying.
+      Purchased collections provide access to the music and
+      usage rights described in the purchase agreement.
+    </p>
+
+  </div>
+
+  <div class="sample-grid">
+
+    <article class="sample-card">
+      <div class="sample-number">SAMPLE 01</div>
+      <h3>Worship & Reverence</h3>
+      <p>
+        Gospel music expressing devotion, faith, gratitude,
+        and reverence for God.
+      </p>
+      <span class="sample-tag">Worship</span>
+    </article>
+
+    <article class="sample-card">
+      <div class="sample-number">SAMPLE 02</div>
+      <h3>Victory & Overcoming</h3>
+      <p>
+        Music built around perseverance, deliverance,
+        restoration, and triumph through faith.
+      </p>
+      <span class="sample-tag">Inspirational</span>
+    </article>
+
+    <article class="sample-card">
+      <div class="sample-number">SAMPLE 03</div>
+      <h3>Contemporary Gospel</h3>
+      <p>
+        Creative gospel expressions suitable for modern
+        musical projects, artists, and audiences.
+      </p>
+      <span class="sample-tag">Contemporary</span>
+    </article>
+
+    <article class="sample-card">
+      <div class="sample-number">SAMPLE 04</div>
+      <h3>Faith & Life</h3>
+      <p>
+        Music exploring purpose, spiritual growth,
+        hardship, hope, and the journey of life.
+      </p>
+      <span class="sample-tag">Life & Faith</span>
+    </article>
+
+    <article class="sample-card">
+      <div class="sample-number">SAMPLE 05</div>
+      <h3>Powerful Gospel Expressions</h3>
+      <p>
+        Music designed to communicate strong messages
+        through memorable gospel arrangements.
+      </p>
+      <span class="sample-tag">Powerful & Expressive</span>
+    </article>
+
+    <article class="sample-card">
+      <div class="sample-number">SAMPLE 06</div>
+      <h3>Creative Gospel Concepts</h3>
+      <p>
+        New musical directions for creators who want
+        original gospel content beyond familiar formats.
+      </p>
+      <span class="sample-tag">Creative Concepts</span>
+    </article>
+
+  </div>
+
+</div>
+</section>
+
+<section class="section pricing" id="music-packages">
+
+<div class="container">
+
+  <div class="section-heading">
+
+    <h2>Choose Your Gospel Music Collection</h2>
+
+    <p>
+      Purchase a collection of original gospel songs
+      for your creative, ministry, or commercial needs.
+      The larger your collection, the less you pay per song.
+    </p>
+
+  </div>
+
+  <div class="price-grid">
+
+    <article class="price-card">
+
+      <div class="song-count">5 Songs</div>
+
+      <div class="price">$49</div>
+
+      <div class="per-song">$9.80 per song</div>
+
+      <p>A starting collection for personal projects
+      and smaller creative needs.</p>
+
+      <ul>
+        <li>5 original gospel songs</li>
+        <li>Creative usage rights</li>
+        <li>Commercial project eligibility</li>
+        <li>Resale rights under the license</li>
+      </ul>
+
+      <a class="btn" href="mailto:admin@leadwithspeaking.com?subject=Inquiry%20for%205%20Song%20Gospel%20Music%20Package">
+        Select Package
+      </a>
+
+    </article>
+
+    <article class="price-card">
+
+      <div class="song-count">10 Songs</div>
+
+      <div class="price">$89</div>
+
+      <div class="per-song">$8.90 per song</div>
+
+      <p>For creators who want more music
+      and more creative possibilities.</p>
+
+      <ul>
+        <li>10 original gospel songs</li>
+        <li>Creative usage rights</li>
+        <li>Commercial project eligibility</li>
+        <li>Resale rights under the license</li>
+      </ul>
+
+      <a class="btn" href="mailto:admin@leadwithspeaking.com?subject=Inquiry%20for%2010%20Song%20Gospel%20Music%20Package">
+        Select Package
+      </a>
+
+    </article>
+
+    <article class="price-card featured">
+
+      <div class="featured-label">FEATURED COLLECTION</div>
+
+      <div class="song-count">20 Songs</div>
+
+      <div class="price">$159</div>
+
+      <div class="per-song">$7.95 per song</div>
+
+      <p>
+        A versatile music collection for creators,
+        ministries, artists, and commercial projects.
+      </p>
+
+      <ul>
+        <li>20 original gospel songs</li>
+        <li>Creative usage rights</li>
+        <li>Commercial project eligibility</li>
+        <li>Resale rights under the license</li>
+        <li>Greater creative flexibility</li>
+      </ul>
+
+      <a class="btn" href="mailto:admin@leadwithspeaking.com?subject=Inquiry%20for%2020%20Song%20Gospel%20Music%20Package">
+        Select Package
+      </a>
+
+    </article>
+
+    <article class="price-card">
+
+      <div class="song-count">30 Songs</div>
+
+      <div class="price">$219</div>
+
+      <div class="per-song">$7.30 per song</div>
+
+      <p>For producers, businesses, and creators
+      developing larger music catalogs.</p>
+
+      <ul>
+        <li>30 original gospel songs</li>
+        <li>Creative usage rights</li>
+        <li>Commercial project eligibility</li>
+        <li>Resale rights under the license</li>
+      </ul>
+
+      <a class="btn" href="mailto:admin@leadwithspeaking.com?subject=Inquiry%20for%2030%20Song%20Gospel%20Music%20Package">
+        Select Package
+      </a>
+
+    </article>
+
+    <article class="price-card">
+
+      <div class="song-count">50 Songs</div>
+
+      <div class="price">$329</div>
+
+      <div class="per-song">$6.58 per song</div>
+
+      <p>A substantial collection for commercial
+      creators and large-scale music projects.</p>
+
+      <ul>
+        <li>50 original gospel songs</li>
+        <li>Creative usage rights</li>
+        <li>Commercial project eligibility</li>
+        <li>Resale rights under the license</li>
+        <li>Maximum collection savings</li>
+      </ul>
+
+      <a class="btn" href="mailto:admin@leadwithspeaking.com?subject=Inquiry%20for%2050%20Song%20Gospel%20Music%20Package">
+        Select Package
+      </a>
+
+    </article>
+
+  </div>
+
+</div>
+</section>
+
+<section class="section">
+
+<div class="container">
+
+  <div class="section-heading">
+
+    <h2>More Than Music. A Creative Asset.</h2>
+
+    <p>
+      Your purchase can become the foundation of something
+      much larger than a single listening experience.
+    </p>
+
+  </div>
+
+  <div class="benefit-grid">
+
+    <article class="benefit">
+      <h3>Make It Your Own</h3>
+      <p>
+        Recreate, rearrange, remix, adapt, or develop
+        purchased songs into your own musical productions,
+        within the terms of your license.
+      </p>
+    </article>
+
+    <article class="benefit">
+      <h3>Build a Music Business</h3>
+      <p>
+        Develop a catalog, create new products,
+        license music to customers, or sell permitted
+        adaptations and recordings.
+      </p>
+    </article>
+
+    <article class="benefit">
+      <h3>Produce Films & Videos</h3>
+      <p>
+        Use purchased music in films, documentaries,
+        short movies, video productions, and creative
+        storytelling projects.
+      </p>
+    </article>
+
+    <article class="benefit">
+      <h3>Create for YouTube & Social Media</h3>
+      <p>
+        Develop gospel content for YouTube,
+        podcasts, social media, video channels,
+        and monetized digital platforms.
+      </p>
+    </article>
+
+    <article class="benefit">
+      <h3>Serve Churches & Ministries</h3>
+      <p>
+        Create worship resources, ministry productions,
+        inspirational content, and original musical
+        presentations.
+      </p>
+    </article>
+
+    <article class="benefit">
+      <h3>Develop New Artists</h3>
+      <p>
+        Build arrangements, artist projects,
+        performances, and new recordings
+        using your purchased music.
+      </p>
+    </article>
+
+  </div>
+
+</div>
+</section>
+
+<section class="dark-section">
+
+<div class="container">
+
+  <div class="section-heading">
+
+    <h2>Imagine What You Could Create</h2>
+
+    <p>
+      A gospel music collection can become a foundation
+      for countless creative and commercial opportunities.
+    </p>
+
+  </div>
+
+  <div class="ideas-grid">
+
+    <div class="idea">
+      <strong>Film & Entertainment</strong>
+      <p>Soundtracks, independent films, trailers,
+      documentaries, and inspirational productions.</p>
+    </div>
+
+    <div class="idea">
+      <strong>Digital Media</strong>
+      <p>Monetized videos, podcast intros,
+      digital channels, and online content.</p>
+    </div>
+
+    <div class="idea">
+      <strong>Music Production</strong>
+      <p>New arrangements, recreated songs,
+      instrumental versions, and artist recordings.</p>
+    </div>
+
+    <div class="idea">
+      <strong>Commercial Ventures</strong>
+      <p>Music catalogs, permitted resale,
+      licensing opportunities, and creative products.</p>
+    </div>
+
+    <div class="idea">
+      <strong>Ministry & Education</strong>
+      <p>Church productions, spiritual presentations,
+      learning resources, and inspirational programs.</p>
+    </div>
+
+    <div class="idea">
+      <strong>Entrepreneurial Projects</strong>
+      <p>Build a creative brand, develop a music business,
+      or use music in products and services.</p>
+    </div>
+
+  </div>
+
+</div>
+</section>
+
+<section class="section" id="purchase">
+
+<div class="container">
+
+  <div class="section-heading">
+
+    <h2>Start Your Music Collection</h2>
+
+    <p>
+      Choose a package and contact us directly to discuss
+      your purchase, payment, music delivery, and licensing.
+    </p>
+
+  </div>
+
+  <div class="contact-box">
+
+    <h3>Ready to Bring Your Vision to Life?</h3>
+
+    <p>
+      Whether you are creating for a ministry, a business,
+      a film, an artist, or a personal project, we would love
+      to hear what you have in mind.
+    </p>
+
+    <p>
+      Click below to email us about your preferred music package.
+      You can ask questions, discuss your project, and arrange
+      your purchase directly.
+    </p>
+
+    <a class="contact-email"
+       href="mailto:admin@leadwithspeaking.com?subject=Gospel%20Music%20Collection%20Inquiry">
+       admin@leadwithspeaking.com
+    </a>
+
+    <br>
+
+    <a class="btn"
+       href="mailto:admin@leadwithspeaking.com?subject=Gospel%20Music%20Collection%20Inquiry">
+       Contact Us to Purchase
+    </a>
+
+    <p class="small">
+      Payment and music delivery arrangements will be confirmed
+      directly by email.
+    </p>
+
+  </div>
+
+</div>
+</section>
+
+<section class="section">
+
+<div class="container">
+
+  <div class="section-heading">
+
+    <h3>Music With Possibilities</h3>
+
+    <p>
+      Whether you are creating for an audience,
+      a ministry, a business, or a personal vision,
+      original gospel music can open new creative directions.
+    </p>
+
+  </div>
+
+</div>
+</section>
+
+</main>
+
+<footer class="footer">
+
+  <p><strong>Original Gospel Music Collections</strong></p>
+
+  <p>Faith. Creativity. Possibility.</p>
+
+  <p class="small">
+    All music usage, commercial rights, resale rights,
+    ownership, and transfer permissions are governed
+    by the written license accompanying each purchase.
+  </p>
+
+  <p class="small">
+    Contact:
+    <a href="mailto:admin@leadwithspeaking.com"
+       style="color:#DCEAF1;">
+       admin@leadwithspeaking.com
+    </a>
+  </p>
+
+</footer>
+
+</div>
+
+</body>
+</html>
