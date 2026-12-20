@@ -1,0 +1,996 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Original Gospel Music, Worship Songs &amp; Devotional Sermons | Felicia Scott Music</title>
+  <meta name="description" content="Listen to and purchase original gospel music, uplifting Christian worship songs, soulful praise singles, and read faith-building sermons and devotionals.">
+  <meta name="keywords" content="original gospel music, buy gospel songs, contemporary Christian worship, soulful praise singles, uplifting faith music, Christian devotionals, online sermons, independent gospel artist, worship tracks for church, inspirational gospel anthems">
+  <meta name="author" content="Felicia Scott">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Original Gospel Music, Worship Songs &amp; Sermons">
+  <meta property="og:description" content="Stream and purchase original gospel singles, soulful worship anthems, and explore written sermons rooted in faith, grace, and renewal.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Original Gospel Music &amp; Devotional Sermons">
+  <meta name="twitter:description" content="Discover new independent gospel music, purchase worship tracks, and read encouraging sermons.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicGroup",
+    "name": "Felicia Scott Gospel Music",
+    "genre": ["Gospel", "Christian Worship", "Inspirational"],
+    "description": "Original gospel music, worship singles available for purchase, and written Christian sermons."
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-espresso: #140f0c;
+      --bg-walnut: #1e1612;
+      --bg-card: #261d17;
+      --text-parchment: #f7efe2;
+      --text-sand: #d4c5b0;
+      --accent-gold: #d8a34a;
+      --accent-gold-hover: #ebb65c;
+      --accent-sage: #6e8571;
+      --accent-terracotta: #b85d3b;
+      --border-subtle: rgba(216, 163, 74, 0.22);
+      --focus-ring: #f0be65;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    body {
+      background-color: var(--bg-espresso);
+      color: var(--text-parchment);
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      line-height: 1.65;
+      background-image:
+        radial-gradient(ellipse 85% 45% at 50% -10%, rgba(216, 163, 74, 0.16), transparent 65%),
+        radial-gradient(circle at 10% 40%, rgba(110, 133, 113, 0.09), transparent 45%);
+    }
+
+    h1, h2, h3, .font-serif {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      line-height: 1.2;
+    }
+
+    a:focus-visible, button:focus-visible, input:focus-visible {
+      outline: 3px solid var(--focus-ring);
+      outline-offset: 3px;
+    }
+
+    .skip-link {
+      position: absolute;
+      top: -100px;
+      left: 1rem;
+      background: var(--accent-gold);
+      color: var(--bg-espresso);
+      font-weight: 700;
+      padding: 0.75rem 1.25rem;
+      border-radius: 0.5rem;
+      z-index: 1000;
+      text-decoration: none;
+    }
+
+    .skip-link:focus {
+      top: 1rem;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    header {
+      background-color: rgba(20, 15, 12, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-subtle);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-wrapper {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 0;
+      gap: 1rem;
+    }
+
+    .brand {
+      text-decoration: none;
+      color: var(--text-parchment);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-eyebrow {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--accent-gold);
+      font-weight: 700;
+    }
+
+    .brand-name {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.65rem;
+      font-weight: 700;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    nav a {
+      color: var(--text-sand);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+      transition: color 0.2s ease;
+    }
+
+    nav a:hover, nav a[aria-current="page"] {
+      color: var(--accent-gold);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.5rem;
+      border-radius: 0.75rem;
+      font-weight: 700;
+      font-size: 0.92rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      background-color: var(--accent-gold);
+      color: var(--bg-espresso);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-gold-hover);
+    }
+
+    .btn-secondary {
+      background-color: var(--bg-card);
+      color: var(--text-parchment);
+      border-color: var(--border-subtle);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent-gold);
+      color: var(--accent-gold);
+    }
+
+    .hero {
+      padding: 4.5rem 0 3.5rem;
+      text-align: center;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .hero-badge {
+      display: inline-block;
+      padding: 0.35rem 1rem;
+      border-radius: 999px;
+      background-color: rgba(110, 133, 113, 0.18);
+      border: 1px solid rgba(110, 133, 113, 0.45);
+      color: #b7ccb9;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.4rem, 5vw, 3.75rem);
+      font-weight: 700;
+      max-width: 820px;
+      margin: 0 auto 1.25rem;
+      color: var(--text-parchment);
+    }
+
+    .hero p {
+      max-width: 680px;
+      margin: 0 auto 2rem;
+      color: var(--text-sand);
+      font-size: 1.05rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+    }
+
+    section {
+      padding: 4rem 0;
+    }
+
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 2.25rem;
+    }
+
+    .section-eyebrow {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--accent-gold);
+      font-weight: 700;
+      display: block;
+      margin-bottom: 0.35rem;
+    }
+
+    .section-title {
+      font-size: clamp(1.9rem, 3.5vw, 2.5rem);
+      font-weight: 700;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.75rem;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.75rem;
+    }
+
+    .card {
+      background: linear-gradient(165deg, var(--bg-card), var(--bg-walnut));
+      border: 1px solid var(--border-subtle);
+      border-radius: 1.25rem;
+      padding: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.25rem;
+    }
+
+    .card-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.8rem;
+      color: var(--accent-gold);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    .price-tag {
+      background-color: rgba(216, 163, 74, 0.16);
+      border: 1px solid rgba(216, 163, 74, 0.4);
+      padding: 0.2rem 0.65rem;
+      border-radius: 0.5rem;
+      color: var(--text-parchment);
+      font-size: 0.85rem;
+    }
+
+    .card h3 {
+      font-size: 1.55rem;
+      margin: 0.4rem 0;
+    }
+
+    .card p {
+      color: var(--text-sand);
+      font-size: 0.94rem;
+    }
+
+    .scripture-quote {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 1.08rem;
+      color: #e6d5b8;
+      border-left: 2px solid var(--accent-sage);
+      padding-left: 0.85rem;
+    }
+
+    .card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid rgba(216, 163, 74, 0.12);
+    }
+
+    .card-actions .btn {
+      flex: 1;
+      padding: 0.65rem 1rem;
+      font-size: 0.86rem;
+    }
+
+    .audio-preview-box {
+      display: none;
+      background-color: var(--bg-espresso);
+      border: 1px solid var(--border-subtle);
+      border-radius: 0.75rem;
+      padding: 0.75rem;
+      margin-top: 0.5rem;
+    }
+
+    .audio-preview-box.active {
+      display: block;
+    }
+
+    .audio-preview-box iframe {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border: 0;
+      border-radius: 0.5rem;
+    }
+
+    .sermon-section {
+      background-color: var(--bg-walnut);
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .service-banner {
+      background: linear-gradient(135deg, rgba(40, 30, 24, 0.95), rgba(29, 22, 18, 0.98));
+      border: 1px solid var(--border-subtle);
+      border-radius: 1.5rem;
+      padding: 2.5rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .sermon-reader[hidden] {
+      display: none !important;
+    }
+
+    .sermon-reader {
+      margin-top: 2rem;
+      padding: clamp(1.25rem, 3vw, 2.5rem);
+      background: linear-gradient(165deg, var(--bg-card), var(--bg-walnut));
+      border: 1px solid var(--border-subtle);
+      border-radius: 1.25rem;
+      scroll-margin-top: 6rem;
+    }
+
+    .sermon-reader:focus {
+      outline: none;
+    }
+
+    .sermon-reader-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .sermon-reader h3 {
+      color: var(--text-parchment);
+      font-size: clamp(1.7rem, 3vw, 2.25rem);
+      margin-bottom: 0.5rem;
+    }
+
+    .sermon-reader h4 {
+      color: var(--accent-gold);
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.45rem;
+      margin: 1.6rem 0 0.55rem;
+    }
+
+    .sermon-reader p, .sermon-reader li {
+      color: var(--text-sand);
+      line-height: 1.85;
+      margin-bottom: 0.9rem;
+      max-width: 850px;
+    }
+
+    .sermon-reader ul {
+      padding-left: 1.4rem;
+      margin: 0.5rem 0 1rem;
+    }
+
+    .sermon-reader .sermon-scripture {
+      color: var(--text-parchment);
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.25rem;
+      font-style: italic;
+      border-left: 3px solid var(--accent-gold);
+      padding: 0.75rem 1rem;
+      margin: 1rem 0 1.5rem;
+      background: rgba(216, 163, 74, 0.07);
+      border-radius: 0 0.6rem 0.6rem 0;
+    }
+
+    .sermon-close {
+      flex: 0 0 auto;
+      border: 1px solid var(--border-subtle);
+      border-radius: 0.65rem;
+      background: var(--bg-espresso);
+      color: var(--text-parchment);
+      padding: 0.65rem 1rem;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .sermon-close:hover {
+      border-color: var(--accent-gold);
+      color: var(--accent-gold);
+    }
+
+    .sermon-prayer {
+      margin-top: 1.5rem;
+      padding: 1.15rem;
+      border: 1px solid var(--border-subtle);
+      border-radius: 0.8rem;
+      background: rgba(216, 163, 74, 0.06);
+    }
+
+    footer {
+      border-top: 1px solid var(--border-subtle);
+      padding: 3rem 0;
+      color: var(--text-sand);
+      font-size: 0.9rem;
+    }
+
+    .footer-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 2rem;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+
+    .footer-links a {
+      color: var(--text-sand);
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      color: var(--accent-gold);
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    @media (max-width: 700px) {
+      .container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+      }
+
+      .nav-wrapper {
+        align-items: flex-start;
+      }
+
+      nav ul {
+        gap: 0.75rem 1rem;
+      }
+
+      .grid-2, .grid-3 {
+        grid-template-columns: 1fr;
+      }
+
+      .service-banner {
+        padding: 1.5rem;
+      }
+
+      .card-meta {
+        gap: 0.5rem;
+        flex-wrap: wrap;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div id="sr-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <header>
+    <div class="container nav-wrapper">
+      <a href="https://sites.google.com/view/feliciasmusicstation" class="brand" aria-label="Sanctuary Gospel Music Home">
+        <span class="brand-eyebrow">Original Worship &amp; Word</span>
+        <span class="brand-name">Sanctuary Gospel Music</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul>
+          <li><a href="https://sites.google.com/view/feliciasmusicstation" aria-current="page">Home</a></li>
+          <li><a href="https://sites.google.com/view/feliciasmusicstation/1-music">Music</a></li>
+          <li><a href="https://sites.google.com/view/feliciasmusicstation/sermon">Why Music Matters</a></li>
+          <li><a href="https://sites.google.com/view/feliciasmusicstation/services">Services</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <span class="hero-badge">Original Gospel Songs &amp; Written Sermons</span>
+        <h1 id="hero-heading">Soul-Stirring Gospel Music &amp; Faith-Building Sermons for Every Season</h1>
+        <p>
+          Welcome to our sanctuary of original Christian worship music and biblical teaching. Preview new independent gospel singles, purchase digital downloads or church performance tracks, and read encouraging sermons designed to strengthen your walk with God.
+        </p>
+        <div class="hero-actions">
+          <a href="https://sites.google.com/view/feliciasmusicstation/1-music" class="btn btn-primary">Browse Music</a>
+          <a href="https://sites.google.com/view/feliciasmusicstation/sermon" class="btn btn-secondary">Why Music Matters</a>
+          <a href="https://sites.google.com/view/feliciasmusicstation/services" class="btn btn-secondary">Contact &amp; Services</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="featured-songs" aria-labelledby="songs-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Digital Store &amp; Preview</span>
+            <h2 id="songs-heading" class="section-title">New Original Gospel Singles</h2>
+          </div>
+          <p style="color: var(--text-sand); max-width: 440px; font-size: 0.94rem;">
+            Listen to each original worship track right here on the page, or purchase high-quality audio downloads and accompaniment tracks.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card" aria-labelledby="song-1-title">
+            <div>
+              <div class="card-meta">
+                <span>Morning &amp; Renewal</span>
+                <span class="price-tag">$1.29 MP3 / WAV</span>
+              </div>
+              <h3 id="song-1-title">Morning Mercy</h3>
+              <p>An uplifting gospel worship track celebrating fresh grace, stillness, and new beginnings at daybreak.</p>
+            </div>
+            <blockquote class="scripture-quote">
+              “His mercies never come to an end; they are new every morning.” — Lamentations 3:22–23
+            </blockquote>
+            <div id="player-G4pK-g75DXA" class="audio-preview-box" aria-label="Audio preview for Morning Mercy"></div>
+            <div class="card-actions">
+              <button type="button" class="btn btn-secondary" data-preview-id="G4pK-g75DXA" data-song-title="Morning Mercy" aria-expanded="false" aria-controls="player-G4pK-g75DXA">
+                Play Preview
+              </button>
+              <a href="https://sites.google.com/view/feliciasmusicstation/1-music" class="btn btn-primary" target="_blank" rel="noopener noreferrer" aria-label="Buy Morning Mercy single">Buy Song</a>
+            </div>
+          </article>
+
+          <article class="card" aria-labelledby="song-2-title">
+            <div>
+              <div class="card-meta">
+                <span>Strength &amp; Courage</span>
+                <span class="price-tag">$1.29 MP3 / WAV</span>
+              </div>
+              <h3 id="song-2-title">Steady in the Fire</h3>
+              <p>A powerful contemporary gospel anthem declaring unshakable faith and peace through life’s hardest trials.</p>
+            </div>
+            <blockquote class="scripture-quote">
+              “When you walk through the fire, you will not be burned.” — Isaiah 43:2
+            </blockquote>
+            <div id="player-OEDmGlogtVA" class="audio-preview-box" aria-label="Audio preview for Steady in the Fire"></div>
+            <div class="card-actions">
+              <button type="button" class="btn btn-secondary" data-preview-id="OEDmGlogtVA" data-song-title="Steady in the Fire" aria-expanded="false" aria-controls="player-OEDmGlogtVA">
+                Play Preview
+              </button>
+              <a href="https://sites.google.com/view/feliciasmusicstation/1-music" class="btn btn-primary" target="_blank" rel="noopener noreferrer" aria-label="Buy Steady in the Fire single">Buy Song</a>
+            </div>
+          </article>
+
+          <article class="card" aria-labelledby="song-3-title">
+            <div>
+              <div class="card-meta">
+                <span>Faith &amp; Victory</span>
+                <span class="price-tag">$1.29 MP3 / WAV</span>
+              </div>
+              <h3 id="song-3-title">Walk in Favor</h3>
+              <p>A joyful anthem of blessing, spiritual confidence, and gratitude for open doors and daily provision.</p>
+            </div>
+            <blockquote class="scripture-quote">
+              “Surely, Lord, you bless the righteous; you surround them with your favor as with a shield.” — Psalm 5:12
+            </blockquote>
+            <div id="player-_UmdxVd77eQ" class="audio-preview-box" aria-label="Audio preview for Walk in Favor"></div>
+            <div class="card-actions">
+              <button type="button" class="btn btn-secondary" data-preview-id="_UmdxVd77eQ" data-song-title="Walk in Favor" aria-expanded="false" aria-controls="player-_UmdxVd77eQ">
+                Play Preview
+              </button>
+              <a href="https://sites.google.com/view/feliciasmusicstation/1-music" class="btn btn-primary" target="_blank" rel="noopener noreferrer" aria-label="Buy Walk in Favor single">Buy Song</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sermon-section" aria-labelledby="sermons-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">The Written Word</span>
+            <h2 id="sermons-heading" class="section-title">Read Our Devotional Sermons</h2>
+          </div>
+          <p style="color: var(--text-sand); max-width: 460px; font-size: 0.94rem;">
+            Alongside our music, explore two full-length written sermons crafted for personal Bible study, quiet reflection, and spiritual encouragement.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card" aria-labelledby="sermon-1-title">
+            <div>
+              <div class="card-meta">
+                <span>Sermon Page 01</span>
+                <span>6 Min Read</span>
+              </div>
+              <h3 id="sermon-1-title">Living Water &amp; Morning Grace: Finding Renewal in Dry Seasons</h3>
+              <p>
+                A scripture-centered message exploring how God restores weary hearts, silences anxious thoughts, and meets us with fresh mercy every morning.
+              </p>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary" data-sermon-toggle="sermon-one-reader" aria-expanded="false" aria-controls="sermon-one-reader">Read Sermon One</button>
+            </div>
+          </article>
+
+          <article class="card" aria-labelledby="sermon-2-title">
+            <div>
+              <div class="card-meta">
+                <span>Sermon Page 02</span>
+                <span>7 Min Read</span>
+              </div>
+              <h3 id="sermon-2-title">Boundaries of Grace &amp; Steady Faith: Standing Firm When Tested</h3>
+              <p>
+                Discover biblical wisdom on guarding your spirit, speaking life with wisdom, and walking forward in obedience even before you see the breakthrough.
+              </p>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary" data-sermon-toggle="sermon-two-reader" aria-expanded="false" aria-controls="sermon-two-reader">Read Sermon Two</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="hero-actions" style="margin-top: 1.75rem;">
+          <a href="https://sites.google.com/view/feliciasmusicstation/sermon" class="btn btn-secondary">Explore More Sermons</a>
+          <a href="https://sites.google.com/view/feliciasmusicstation/services" class="btn btn-primary">Submit a Prayer Request</a>
+          <a href="https://sites.google.com/view/feliciasmusicstation/sermon" class="btn btn-secondary">Visit Devotional Library</a>
+        </div>
+
+        <article id="sermon-one-reader" class="sermon-reader" hidden tabindex="-1" aria-labelledby="sermon-one-reader-title">
+          <div class="sermon-reader-header">
+            <div>
+              <span class="section-eyebrow">Sermon One · Grace &amp; Renewal</span>
+              <h3 id="sermon-one-reader-title">Living Water &amp; Morning Grace: Finding Renewal in Dry Seasons</h3>
+              <p>Scripture focus: John 4:7–14 and Lamentations 3:22–23</p>
+            </div>
+            <button type="button" class="sermon-close" data-sermon-close aria-label="Close sermon one">Close Sermon</button>
+          </div>
+
+          <p class="sermon-scripture">“Whoever drinks the water I give them will never thirst.” — John 4:14</p>
+
+          <h4>When the Soul Becomes Weary</h4>
+          <p>There are seasons when a person can continue meeting responsibilities while quietly feeling empty inside. The days keep moving, obligations remain, and people may see someone who is managing life. Yet beneath the surface there can be questions, disappointment, exhaustion, and a longing for something deeper than another temporary solution.</p>
+          <p>Scripture does not pretend that human beings never experience dry seasons. It points us toward the One who can meet us in them. In John 4, Jesus speaks with a woman who comes to draw water. During that conversation, He moves beyond the water in the well and introduces her to a source of life that reaches deeper than physical thirst.</p>
+          <p>Her encounter reminds us that God is not limited to meeting only the needs we know how to explain. We may arrive focused on one concern and discover that the Lord is addressing the condition of our hearts as well.</p>
+
+          <h4>The Difference Between Temporary Relief and Lasting Renewal</h4>
+          <p>Temporary relief has its place. Rest, wise counsel, supportive relationships, and practical changes can all be gifts. But none of these can take the place of a living relationship with God. We can spend our energy trying to make every circumstance satisfy us, only to find that the relief does not last.</p>
+          <p>Jesus offers living water: a life rooted in Him rather than in the changing approval, security, or conditions around us. This does not mean that every difficulty disappears immediately. It means that hardship does not have to become the source that defines us. Our hope can remain anchored in the character and faithfulness of God.</p>
+          <p>When we return to Him through prayer, Scripture, repentance, and obedience, we are not performing a ritual to earn His attention. We are responding to the invitation of the One who already knows our need.</p>
+
+          <h4>Mercy for the Day in Front of You</h4>
+          <p>Lamentations 3 speaks of the Lord’s compassion and faithfulness, declaring that His mercies are new every morning. These words were written in the middle of grief, not from a life untouched by trouble. That context matters. Biblical hope is not denial. It is the decision to remember God's character even when circumstances are painful.</p>
+          <p>A new morning does not require you to pretend yesterday did not happen. You can acknowledge what hurt, learn from what needs to change, and still receive today as an opportunity to walk with God. You do not have to solve the entire future before taking the next faithful step.</p>
+          <p>Sometimes renewal begins with a quiet and honest prayer: “Lord, I am tired. Show me what is mine to carry today, what I need to release, and how to remain faithful in the next step.” That prayer can become the beginning of a more deliberate walk.</p>
+
+          <h4>Practicing Renewal</h4>
+          <ul>
+            <li><strong>Begin with honesty.</strong> Tell God what is weighing on your heart instead of hiding your real condition behind familiar words.</li>
+            <li><strong>Return to the Word.</strong> Read a short passage slowly. Consider what it reveals about God's character and what response it invites from you.</li>
+            <li><strong>Separate what you can change from what you cannot control.</strong> Take responsibility for your choices while entrusting the outcome to God.</li>
+            <li><strong>Choose one faithful action.</strong> Make the call, offer the apology, establish the boundary, complete the responsibility, or take the needed rest.</li>
+            <li><strong>Remember mercy again tomorrow.</strong> Renewal is often a continuing practice, not a single emotional moment.</li>
+          </ul>
+
+          <h4>A Closing Reflection</h4>
+          <p>You may be in a season that feels longer than you expected. Do not measure God's faithfulness only by how quickly a circumstance changes. The Lord can strengthen your inner life while you are still waiting for an outward answer. He can teach you patience without asking you to call injustice good. He can restore hope while you are still doing the difficult work of rebuilding.</p>
+          <p>Come to Christ with the thirst you actually have. Let His Word correct, comfort, and guide you. Receive the mercy available for this day, and take the next step with Him.</p>
+
+          <div class="sermon-prayer">
+            <h4>Prayer</h4>
+            <p>Father, You know the places where I feel weary and the needs I struggle to put into words. Draw my heart back to You. Teach me to seek lasting life in Christ rather than depending on things that cannot satisfy. Give me wisdom for the decisions before me, courage to do what is right, and grace to release what I cannot control. Thank You for compassion that meets me today. Help me walk in Your truth one step at a time. In Jesus’ name, Amen.</p>
+          </div>
+        </article>
+
+        <article id="sermon-two-reader" class="sermon-reader" hidden tabindex="-1" aria-labelledby="sermon-two-reader-title">
+          <div class="sermon-reader-header">
+            <div>
+              <span class="section-eyebrow">Sermon Two · Standing in Faith</span>
+              <h3 id="sermon-two-reader-title">Boundaries of Grace &amp; Steady Faith: Standing Firm When Tested</h3>
+              <p>Scripture focus: Ephesians 6:10–18, Proverbs 4:23, and James 1:5</p>
+            </div>
+            <button type="button" class="sermon-close" data-sermon-close aria-label="Close sermon two">Close Sermon</button>
+          </div>
+
+          <p class="sermon-scripture">“Above all else, guard your heart, for everything you do flows from it.” — Proverbs 4:23</p>
+
+          <h4>Faith Is More Than a Feeling</h4>
+          <p>It is easy to speak about faith when life is orderly. The test comes when pressure challenges our patience, when people misunderstand us, when plans change, or when we must keep doing what is right without seeing immediate results.</p>
+          <p>Steady faith is not the absence of questions or emotion. It is a commitment to remain responsive to God when our feelings are unsettled. It means allowing Scripture, rather than fear or frustration, to shape our decisions.</p>
+          <p>Ephesians 6 reminds believers that strength is found in the Lord. The passage describes spiritual armor because the Christian life calls for alertness, truth, righteousness, readiness, faith, salvation, the Word of God, and prayer. These are not decorations. They describe a life that is being prepared to stand.</p>
+
+          <h4>Guarding Your Heart Without Hardening It</h4>
+          <p>Proverbs 4:23 calls us to guard the heart because the direction of our lives is deeply connected to what we allow to shape our inner world. Guarding your heart does not mean becoming cold, suspicious, or unwilling to forgive. It means exercising discernment about what receives your attention, influences your thinking, and repeatedly pulls you away from what is true.</p>
+          <p>Grace and boundaries can work together. You can forgive someone without giving them unlimited access to you. You can speak respectfully while refusing to participate in destructive behavior. You can care about a person and still recognize that a situation requires distance, accountability, or help from others.</p>
+          <p>A boundary is not a tool for controlling another person. It is a clear decision about your own conduct and what you will participate in. A wise boundary can protect peace, preserve responsibility, and make room for healthier relationships.</p>
+
+          <h4>Speak With Wisdom, Not Reaction</h4>
+          <p>Pressure often tempts us to answer immediately. We may want to defend ourselves, return an insult, or make a decision while anger is still directing our thoughts. But a moment of reaction can create consequences that last much longer than the emotion that produced it.</p>
+          <p>James 1:5 teaches that anyone who lacks wisdom can ask God, who gives generously. Asking for wisdom may mean pausing before a response, seeking counsel from a mature and trustworthy person, checking the facts, or choosing words that are honest without being cruel.</p>
+          <p>Speaking life does not mean pretending that wrong is right. It means telling the truth in a way that reflects integrity. Sometimes the wisest words are a calm correction. Sometimes they are a clear “no.” Sometimes wisdom chooses silence until a conversation can happen with greater clarity.</p>
+
+          <h4>Standing Firm While You Wait</h4>
+          <p>Waiting can expose what we trust. When an answer is delayed, we may be tempted to abandon our convictions or force an outcome. Steady faith calls us to keep doing the good that is ours to do while refusing to make fear our guide.</p>
+          <p>Standing firm does not mean refusing to adapt. God can lead us to change a plan, learn a new skill, ask for assistance, or leave a harmful environment. Faithfulness is not stubborn attachment to one method. It is a willingness to obey God as He gives direction.</p>
+          <p>There may be practical work to complete while you pray: prepare carefully, manage your responsibilities, repair what you can, and seek wise support. Trust and action are not enemies. A faithful life can include both prayerful dependence and diligent effort.</p>
+
+          <h4>Ways to Practice Steady Faith</h4>
+          <ul>
+            <li><strong>Check the source of your response.</strong> Ask whether fear, pride, resentment, or truth is influencing your next decision.</li>
+            <li><strong>Establish clear boundaries.</strong> Identify what behavior you can accept, what you must address, and when you need to step away or seek help.</li>
+            <li><strong>Choose words carefully.</strong> Be truthful, direct, and respectful. Do not confuse harshness with strength.</li>
+            <li><strong>Ask for wisdom.</strong> Pray, study Scripture, and seek counsel from people whose judgment and character you trust.</li>
+            <li><strong>Continue doing what is right.</strong> Take the next responsible step even when the final outcome is not yet visible.</li>
+          </ul>
+
+          <h4>A Closing Reflection</h4>
+          <p>You do not have to become hard to become strong. You do not have to surrender your convictions to keep the peace, and you do not have to create conflict to prove that you are firm. Let your strength be shaped by truth, humility, courage, and self-control.</p>
+          <p>When you are tested, return to what God has said. Guard your heart, ask for wisdom, and let your actions reflect the faith you profess. You may not control every circumstance or every person's choices, but with God's help you can choose how you respond.</p>
+
+          <div class="sermon-prayer">
+            <h4>Prayer</h4>
+            <p>Lord, strengthen me to stand in truth without becoming hard in heart. Give me discernment to recognize what I should welcome and what I must refuse. Teach me to speak with wisdom, forgive without abandoning healthy boundaries, and act with courage instead of fear. When I am uncertain, help me seek Your wisdom. Keep my thoughts grounded in Your Word and guide my decisions so that my life reflects Your grace. In Jesus’ name, Amen.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="worship-services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="service-banner">
+          <div>
+            <span class="section-eyebrow">Direct Support &amp; Ministry Use</span>
+            <h2 id="services-heading" class="section-title" style="margin-bottom: 0.75rem;">
+              Digital Downloads, Instrumental Tracks &amp; Worship Bundles
+            </h2>
+            <p style="color: var(--text-sand); margin-bottom: 1.5rem;">
+              Every purchase directly supports the creation of new independent gospel music and free devotional resources. Available options include single MP3/WAV downloads, lyric sheets, and instrumental performance tracks for soloists and church worship teams.
+            </p>
+
+            <div class="hero-actions" style="justify-content: flex-start;">
+              <a href="https://sites.google.com/view/feliciasmusicstation/1-music" class="btn btn-primary">Explore Full Catalog</a>
+              <a href="https://sites.google.com/view/feliciasmusicstation/services" class="btn btn-secondary">Browse Instrumental Tracks</a>
+              <a href="https://sites.google.com/view/feliciasmusicstation/services" class="btn btn-secondary">Church Licensing Details</a>
+              <a href="https://sites.google.com/view/feliciasmusicstation/services" class="btn btn-secondary">Request Custom Worship Music</a>
+            </div>
+          </div>
+
+          <div class="card" style="background: var(--bg-espresso);">
+            <h3 style="font-size: 1.45rem; color: var(--accent-gold);">What’s Included in Store Releases</h3>
+            <ul style="color: var(--text-sand); padding-left: 1.25rem; display: flex; flex-direction: column; gap: 0.6rem; font-size: 0.94rem;">
+              <li><strong>Single Track Downloads:</strong> High-resolution audio for personal listening.</li>
+              <li><strong>Accompaniment / Instrumental Tracks:</strong> Ready for church solos and live worship services.</li>
+              <li><strong>Printable Lyric &amp; Scripture Sheets:</strong> Formatted for congregation or small-group study.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <p class="font-serif" style="font-size: 1.35rem; color: var(--text-parchment); font-weight: 700;">
+          Sanctuary Gospel Music
+        </p>
+        <p style="margin-top: 0.35rem; max-width: 400px;">
+          Original Christian worship songs, gospel singles, and written sermons shared to uplift and encourage believers everywhere.
+        </p>
+      </div>
+
+      <nav aria-label="Footer Navigation">
+        <ul class="footer-links">
+          <li><a href="https://sites.google.com/view/feliciasmusicstation">Home</a></li>
+          <li><a href="https://sites.google.com/view/feliciasmusicstation/1-music">Buy Songs</a></li>
+          <li><a href="https://sites.google.com/view/feliciasmusicstation/sermon">Why Music Matters</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const previewButtons = document.querySelectorAll('[data-preview-id]');
+      const announcer = document.getElementById('sr-announcer');
+      let activeVideoId = null;
+
+      previewButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const videoId = btn.getAttribute('data-preview-id');
+          const songTitle = btn.getAttribute('data-song-title');
+          const targetBox = document.getElementById(`player-${videoId}`);
+
+          document.querySelectorAll('.audio-preview-box').forEach((box) => {
+            box.classList.remove('active');
+            box.innerHTML = '';
+          });
+
+          previewButtons.forEach((otherBtn) => {
+            otherBtn.textContent = 'Play Preview';
+            otherBtn.setAttribute('aria-expanded', 'false');
+          });
+
+          if (activeVideoId === videoId) {
+            activeVideoId = null;
+            announcer.textContent = `Closed preview for ${songTitle}.`;
+            return;
+          }
+
+          activeVideoId = videoId;
+          targetBox.classList.add('active');
+
+          targetBox.innerHTML = `
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/${videoId}?rel=0&modestbranding=1&iv_load_policy=3&autoplay=1"
+              title="Audio and video preview for ${songTitle}"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          `;
+
+          btn.textContent = 'Close Preview';
+          btn.setAttribute('aria-expanded', 'true');
+          announcer.textContent = `Playing preview for ${songTitle}.`;
+        });
+      });
+    })();
+
+    /* Inline sermon reader */
+    (function () {
+      const sermonButtons = document.querySelectorAll('[data-sermon-toggle]');
+      const sermonPanels = document.querySelectorAll('.sermon-reader');
+      const announcer = document.getElementById('sr-announcer');
+
+      function closeSermon(panel) {
+        if (!panel) return;
+
+        panel.hidden = true;
+
+        const button = document.querySelector(
+          `[data-sermon-toggle="${panel.id}"]`
+        );
+
+        if (button) {
+          button.setAttribute('aria-expanded', 'false');
+          button.textContent = button.dataset.originalText || 'Read Sermon';
+        }
+      }
+
+      sermonButtons.forEach((button) => {
+        button.dataset.originalText = button.textContent.trim();
+
+        button.addEventListener('click', () => {
+          const panelId = button.getAttribute('data-sermon-toggle');
+          const panel = document.getElementById(panelId);
+          const isAlreadyOpen = panel && !panel.hidden;
+
+          sermonPanels.forEach(closeSermon);
+
+          if (panel && !isAlreadyOpen) {
+            panel.hidden = false;
+            button.setAttribute('aria-expanded', 'true');
+            button.textContent = 'Close Sermon';
+
+            panel.focus();
+            panel.scrollIntoView({
+              behavior: 'smooth',
+              block: 'start'
+            });
+
+            const title = panel.querySelector('h3');
+
+            announcer.textContent = title
+              ? `${title.textContent} is now open below.`
+              : 'Sermon is now open below.';
+          } else {
+            announcer.textContent = 'Sermon closed.';
+          }
+        });
+      });
+
+      document.querySelectorAll('[data-sermon-close]').forEach((button) => {
+        button.addEventListener('click', () => {
+          const panel = button.closest('.sermon-reader');
+
+          if (!panel) return;
+
+          closeSermon(panel);
+
+          const toggle = document.querySelector(
+            `[data-sermon-toggle="${panel.id}"]`
+          );
+
+          if (toggle) {
+            toggle.focus();
+            announcer.textContent = 'Sermon closed.';
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
